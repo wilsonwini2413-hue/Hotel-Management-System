@@ -1,0 +1,9 @@
+
+<h2>Restaurant</h2>
+<form method="post">
+{% for item,price in menu.items() %}
+{{item}} ({{price}}): <input name="{{item}}" value="0"><br>
+{% endfor %}
+<button>Calculate</button>
+</form>
+<p>Total: {{total}}</p>
